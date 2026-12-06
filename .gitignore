@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/
+*.csv
+*.npy
+*.gz
+*.ubj
+*.log
+runs/*/
